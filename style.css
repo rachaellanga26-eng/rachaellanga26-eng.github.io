@@ -4,3 +4,22 @@ body{
   color: #24374b;
   margin: 40px;
 }
+
+h1{
+  font-family: Georgia, serif;
+  font-size: 48px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+h2{
+  font-size: 18px;
+  font-weight: normal;
+  letter-spacing: 1px;
+}
+
+p{
+  font-size: 18px;
+  color: #454b52;
+  line-height: 1.6;
+}
