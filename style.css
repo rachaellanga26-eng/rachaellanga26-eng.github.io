@@ -23,3 +23,89 @@ p{
   color: #454b52;
   line-height: 1.6;
 }
+
+/* Portfolio layout */
+body {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 48px 28px;
+}
+
+header {
+    padding: 24px 0;
+    border-bottom: 1px solid #c9c5bd;
+}
+
+.tagline {
+    font-size: 18px;
+    letter-spacing: 1px;
+    color: #24374b;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 28px;
+}
+
+a {
+    color: #24374b;
+    font-weight: bold;
+    text-underline-offset: 4px;
+}
+
+section {
+    margin: 48px 0;
+    scroll-margin-top: 24px;
+}
+
+section h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    letter-spacing: 0;
+    margin-bottom: 20px;
+}
+
+.project {
+    background: #fff;
+    border: 1px solid #dedad2;
+    border-left: 4px solid #24374b;
+    padding: 24px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.project h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin: 0 0 8px;
+}
+
+.category {
+    font-size: 14px;
+    color: #59636f;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 8px;
+}
+
+li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+footer {
+    border-top: 1px solid #c9c5bd;
+    padding-top: 16px;
+    margin-top: 48px;
+}
+
+@media (max-width: 600px) {
+    body { padding: 24px 18px; }
+    h1 { font-size: 36px; }
+    section h2 { font-size: 26px; }
+    .project { padding: 18px; }
+}
