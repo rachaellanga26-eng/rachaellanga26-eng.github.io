@@ -1,0 +1,72 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3319 >>
+stream
+0.12 g BT /F2 11 Tf 1 0 0 1 44 751 Tm (RACHAEL LANGA) Tj ET
+0.14 g BT /F2 24 Tf 1 0 0 1 44 722 Tm (Digital Forensics Examination) Tj ET
+0.32 g BT /F1 12 Tf 1 0 0 1 44 698 Tm (Academic case study | SUNY Orange | 2026) Tj ET
+0.71 G 0.65 w 44 683 m 568 683 l S
+0.95 g 44 635 524 34 re f
+0.14 g BT /F2 10 Tf 1 0 0 1 55 655 Tm (SIMULATED CLASSROOM ASSIGNMENT) Tj ET
+0.24 g BT /F1 10 Tf 1 0 0 1 55 642 Tm (Fictional scenario; not a real client engagement or forensic investigation.) Tj ET
+0.14 g BT /F2 12 Tf 1 0 0 1 44 616 Tm (Project scope) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 599 Tm (For a Cyber Crime Investigations assignment, I authored a 15-page forensic examination) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 585 Tm (report based on a fictional allegation of internal financial misconduct. The objective was) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 571 Tm (to demonstrate how an examiner would preserve digital evidence, analyze artifacts, document) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 557 Tm (findings, and recommend defensible follow-up.) Tj ET
+0.14 g BT /F2 12 Tf 1 0 0 1 44 531 Tm (Evidence acquisition and integrity) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 514 Tm (The report described controlled evidence intake, chain-of-custody documentation, forensic) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 500 Tm (imaging, and SHA-256 hash verification. It mapped the roles of FTK Imager, Autopsy, Magnet) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 486 Tm (AXIOM, Registry Explorer, Windows Event Viewer, and Wireshark to the proposed examination) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 472 Tm (workflow.) Tj ET
+0.14 g BT /F2 12 Tf 1 0 0 1 44 446 Tm (Artifact assessment) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 429 Tm (I organized the simulated findings by browser history, file-system activity and deleted) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 415 Tm (files, USB connection records, communication artifacts, and network activity. I linked) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 401 Tm (observations across artifact categories to explain why the scenario warranted further) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 387 Tm (investigation.) Tj ET
+0.14 g BT /F2 12 Tf 1 0 0 1 44 361 Tm (Limitations and investigative follow-up) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 344 Tm (The scenario left removable storage unrecovered and communication content incomplete. I) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 330 Tm (identified further sources for corroboration: firewall, proxy and DNS records, physical) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 316 Tm (media, and transaction logs. Timing correlations and service activity can inform an) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 302 Tm (investigation but do not independently establish file transfer, intent, or guilt.) Tj ET
+0.14 g BT /F2 12 Tf 1 0 0 1 44 276 Tm (Skills demonstrated) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 259 Tm (Digital forensic methodology | Evidence integrity | Chain of custody | Artifact) Tj ET
+0.14 g BT /F1 10.8 Tf 1 0 0 1 44 245 Tm (interpretation | Technical reporting | Documentation of uncertainty | Risk-based follow-up) Tj ET
+0.71 G 0.65 w 44 46 m 568 46 l S
+0.35 g BT /F1 8.6 Tf 1 0 0 1 44 31 Tm (Portfolio summary derived from my original academic report. No client or case identifiers included.) Tj ET
+0.35 g BT /F1 8.6 Tf 1 0 0 1 559 31 Tm (1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Title (Digital Forensics Examination - Academic Case Study) /Author (Rachael Langa) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+0000003767 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+3873
+%%EOF
